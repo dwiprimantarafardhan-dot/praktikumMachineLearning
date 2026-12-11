@@ -1,0 +1,23 @@
+{
+  "Random Forest": {
+    "F1 CV": 0.997,
+    "F1 Test": 1.0,
+    "Recall": 1.0,
+    "Interpretability": 3,
+    "Skor Gabungan": 0.88
+  },
+  "Gradient Boosting": {
+    "F1 CV": 0.985,
+    "F1 Test": 0.99,
+    "Recall": 0.98,
+    "Interpretability": 2,
+    "Skor Gabungan": 0.813
+  },
+  "SVM": {
+    "F1 CV": 0.987,
+    "F1 Test": 1.0,
+    "Recall": 1.0,
+    "Interpretability": 2,
+    "Skor Gabungan": 0.82
+  }
+}
